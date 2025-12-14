@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+{% load django_bootstrap5 %}
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Funcionário não encontrado</title>
+    {% bootstrap_css %}
+  </head>
+  <body class="container mt-5">
+    <div class="card shadow p-4 text-center">
+      <h1 class="text-danger">404</h1>
+      <h3>Funcionário não encontrado</h3>
+
+      <p class="mt-3">
+        O funcionário solicitado não existe ou foi removido do sistema.
+      </p>
+
+      <a href="{% url 'lista_funcionarios' %}" class="btn btn-primary mt-3">
+        Voltar para a lista
+      </a>
+    </div>
+  </body>
+</html>
